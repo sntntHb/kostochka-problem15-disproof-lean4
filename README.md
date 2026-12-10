@@ -1,5 +1,7 @@
 # Disproof of Problem 15 (A. Kostochka) from the Julius Petersen Graph Theory Conference (1992)
 
+[![unsolved-science PR #4875](https://img.shields.io/badge/unsolved--science-PR%20%234875-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4875)
+
 ## Source Problem
 
 From **J. Bang-Jensen and B. Toft**, *"Unsolved problems presented at the Julius Petersen Graph Theory Conference"*, *Discrete Mathematics* 101 (1992), 351–360, page 355 (DOI: `10.1016/0012-365X(92)90616-N`):
