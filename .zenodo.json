@@ -1,0 +1,16 @@
+{
+  "title": "Disproof of Problem 15 (A. Kostochka) from the Julius Petersen Graph Theory Conference (1992)",
+  "description": "Standalone Init-only Lean 4 formalization disproving A. Kostochka's Conjecture (Problem 15, Julius Petersen Graph Theory Conference / Discrete Math. 101, 1992) for every integer k >= 2 via K_{2k+3} - M_m (FORM-21575)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

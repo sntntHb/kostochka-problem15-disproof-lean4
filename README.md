@@ -1,6 +1,7 @@
 # Disproof of Problem 15 (A. Kostochka) from the Julius Petersen Graph Theory Conference (1992)
 
 [![unsolved-science PR #4875](https://img.shields.io/badge/unsolved--science-PR%20%234875-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4875)
+[![Verify Lean 4](https://github.com/sntntHb/kostochka-problem15-disproof-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/kostochka-problem15-disproof-lean4/actions/workflows/verify.yml)
 
 ## Source Problem
 
